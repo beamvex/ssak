@@ -7,3 +7,5 @@ COPY tmp/chrome.deb .
 
 RUN dpkg -i chrome.deb; exit 0
 RUN apt-get -f -y install
+
+RUN apt install -y python-is-python3 pip
