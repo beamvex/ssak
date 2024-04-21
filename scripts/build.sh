@@ -1,12 +1,6 @@
 #!/bin/bash
 
-DOCKERFILE=Dockerfile.base
-IMAGE_NAME=ssak
-IMAGE_VARIATION=aplha-slim
-ARCH=amd64
-DEB_URL=https://dl.google.com/linux/direct/google-chrome-stable_current_${ARCH}.deb
-TMP=tmp
-CHROME_DEB=${TMP}/chrome.deb
+. ./scripts/setenv.sh
 
 mkdir ${TMP}
 
