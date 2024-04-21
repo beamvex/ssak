@@ -1,2 +1,5 @@
 FROM debian:bookworm-slim
 
+COPY --from=ssak:base /opt/google/chrome /opt/google/chrome
+
+COPY --from=ssak:base /usr/lib/x86_64-linux-gnu /usr/lib/

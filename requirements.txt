@@ -1,0 +1,6 @@
+selenium 
+selenium-stealth 
+webdriver-manager 
+jinja2
+beautifulsoup4
+lxml

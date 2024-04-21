@@ -9,7 +9,4 @@ if [ ! -f ${CHROME_DEB} ]; then
 
 fi
 
-
-docker build -t ${IMAGE_NAME}:${IMAGE_BASE_TAG} . -f ${DOCKERFILE_BASE} 
-
-docker build -t ${IMAGE_NAME}:${IMAGE_VARIATION} . -f ${DOCKERFILE_SLIM} 
+docker build -t ${IMAGE_NAME}:${IMAGE_VARIATION} .  
