@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/sh
 
 export IMAGE_NAME=animalmutha76/ssak
 export IMAGE_VARIATION=slim
