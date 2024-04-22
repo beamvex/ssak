@@ -27,3 +27,5 @@ build:
   script:
     - chmod 700 scripts/*
     - ./scripts/build.sh 
+    - docker login -u ${DCK_USR} --password-stdin <<<${DCK_PASS}
+    - docker push ssak:slim
