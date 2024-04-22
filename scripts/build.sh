@@ -5,7 +5,7 @@
 mkdir ${TMP}
 
 if [ ! -f ${CHROME_DEB} ]; then
-    curl ${DEB_URL} -o ${CHROME_DEB} 
+    wget ${DEB_URL} -O ${CHROME_DEB} 
 
 fi
 
