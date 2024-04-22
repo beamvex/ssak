@@ -25,4 +25,5 @@ variables:
 build:
   stage: build
   script:
-    - scripts/build.sh 
+    - chmod 700 scripts/build.sh
+    - ./scripts/build.sh 
