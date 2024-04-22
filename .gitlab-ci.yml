@@ -1,7 +1,7 @@
 default:
-  image: devopsinfra/docker-terragrunt:aws-tf-1.1.7-tg-0.36.6
-  #services:
-   # - docker:24.0.5-dind
+  image: docker:24.0.5
+  services:
+    - docker:24.0.5-dind
   before_script:
     - docker info
 
@@ -25,5 +25,6 @@ variables:
 build:
   stage: build
   script:
+    - find .
     - chmod 700 scripts/build.sh
-    - ./scripts/build.sh 
+    - scripts/build.sh 
