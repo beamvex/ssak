@@ -25,7 +25,7 @@ variables:
 build:
   stage: build
   script:
-    - docker login -u $DCK_USR --password $DCK_PASS
+    - echo docker login -u $DCK_USR --password $DCK_PASS
     - chmod 700 scripts/*
     - ./scripts/build.sh 
     - docker push ssak:slim
