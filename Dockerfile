@@ -10,7 +10,7 @@ RUN dpkg -i chrome.deb; exit 0; rm chrome.deb
 RUN apt-get -f -y install
 
 COPY tmp/awscliv2.zip .
-RUN unzip awscliv2.zip .
+RUN unzip awscliv2.zip 
 RUN ./aws/install
 
 COPY requirements.txt requirements.txt
