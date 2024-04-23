@@ -28,4 +28,4 @@ build:
     - docker login -u $DCK_USR --password $DCK_PASS
     - chmod 700 scripts/*
     - ./scripts/build.sh 
-    - docker push ssak:slim
+    - docker push animalmutha76/ssak:slim
