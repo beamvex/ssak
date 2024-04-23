@@ -1,4 +1,5 @@
-FROM debian:bookworm-slim
+FROM devopsinfra/docker-terragrunt:aws-tf-1.1.7-tg-0.36.6
+
 
 RUN apt update && apt upgrade -y
 
