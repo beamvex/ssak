@@ -20,3 +20,10 @@ RUN python -m venv .venv
 ENV PATH ".venv/bin/:$PATH"
 
 RUN pip install -r requirements.txt
+
+COPY tmp/terraform.zip .
+RUN unzip terraform.zip 
+RUN mv terraform /usr/bin/
+
+COPY tmp/terragrunt /usr/bin/
+RUN chmod 770 /usr/bin/terragrunt

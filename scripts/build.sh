@@ -15,4 +15,17 @@ if [ ! -f ${AWSCLI_ZIP} ]; then
 
 fi
 
+if [ ! -f ${TERRAFORM_ZIP} ]; then
+
+    wget "${TERRAFORM_URL}" -O "${TERRAFORM_ZIP}"
+
+fi
+
+
+if [ ! -f ${TERRAGRUNT_EXE} ]; then
+
+    wget "${TERRAGRUNT_URL}" -O "${TERRAGRUNT_EXE}"
+
+fi
+
 docker build -t ${IMAGE_NAME}:${IMAGE_VARIATION} .  
