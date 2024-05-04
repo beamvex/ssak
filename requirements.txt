@@ -4,3 +4,6 @@ webdriver-manager
 jinja2
 beautifulsoup4
 lxml
+boto3
+pyarrow
+requests
