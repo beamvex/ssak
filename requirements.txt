@@ -11,3 +11,4 @@ selenium-wire
 blinker<1.8.0
 setuptools
 jsonpath-ng
+openpyxl
