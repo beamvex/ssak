@@ -28,4 +28,6 @@ if [ ! -f ${TERRAGRUNT_EXE} ]; then
 
 fi
 
+IMAGE_VARIATION=${1}
+
 docker build -t ${IMAGE_NAME}:${IMAGE_VARIATION} .  

@@ -24,8 +24,20 @@ variables:
 
 build:
   stage: build
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main"'
   script:
     - docker login -u $DCK_USR --password $DCK_PASS
     - chmod 700 scripts/*
     - ./scripts/build.sh 
     - docker push animalmutha76/ssak:slim
+
+builddevops:
+  stage: build
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "devops"'
+  script:
+    - docker login -u $DCK_USR --password $DCK_PASS
+    - chmod 700 scripts/*
+    - ./scripts/build.sh devops 
+    - docker push animalmutha76/ssak:devops
