@@ -22,16 +22,6 @@ variables:
   # container, thanks to volume mount from config.toml
   DOCKER_TLS_CERTDIR: "/certs"
 
-build:
-  stage: build
-  rules:
-    - if: '$CI_COMMIT_BRANCH == "main"'
-  script:
-    - docker login -u $DCK_USR --password $DCK_PASS
-    - chmod 700 scripts/*
-    - ./scripts/build.sh 
-    - docker push animalmutha76/ssak:slim
-
 builddevops:
   stage: build
   rules:
