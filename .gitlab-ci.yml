@@ -51,3 +51,14 @@ buildchrome:
     - chmod 700 scripts/*
     - ./scripts/build.sh chrome
     - docker push animalmutha76/ssak:chrome
+
+
+buildslim:
+  stage: build
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "slim"'
+  script:
+    - docker login -u $DCK_USR --password $DCK_PASS
+    - chmod 700 scripts/*
+    - ./scripts/build.sh slim
+    - docker push animalmutha76/ssak:slim

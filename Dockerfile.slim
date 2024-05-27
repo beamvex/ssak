@@ -1,5 +1,9 @@
-FROM debian:bookworm-slim
+FROM animalmutha76/ssak:chrome
 
-COPY --from=ssak:base /opt/google/chrome /opt/google/chrome
+COPY requirements.txt requirements.txt
 
-COPY --from=ssak:base /usr/lib/x86_64-linux-gnu /usr/lib/
+RUN python -m venv .venv
+
+ENV PATH ".venv/bin/:$PATH"
+
+RUN pip install -r requirements.txt
