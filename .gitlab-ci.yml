@@ -41,3 +41,13 @@ builddevops:
     - chmod 700 scripts/*
     - ./scripts/build.sh devops 
     - docker push animalmutha76/ssak:devops
+
+buildchrome:
+  stage: build
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "chrome"'
+  script:
+    - docker login -u $DCK_USR --password $DCK_PASS
+    - chmod 700 scripts/*
+    - ./scripts/build.sh chrome
+    - docker push animalmutha76/ssak:chrome
